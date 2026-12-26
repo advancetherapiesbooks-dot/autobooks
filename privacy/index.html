@@ -9,7 +9,7 @@
 <h2>What it handles</h2>
 <ul>
 <li><strong>QuickBooks accounting data of the company's own file:</strong> account names, tax codes, items, and the journal entries, deposits, purchases and transfers Autobooks posts after the owner approves them. It asks Intuit for one permission only: accounting (<code>com.intuit.quickbooks.accounting</code>).</li>
-<li><strong>Small files saved beside the app on the Mac:</strong> monthly lists of entries to approve, a records file, a log, a file of month-end totals, a report file written by the company's separate receipt sweep, and a list of receipts or documents the owner asked to have fetched (<code>Fetch requests.json</code>, with supplier names, amounts and dates). These hold amounts, dates, supplier names and account names.</li>
+<li><strong>Small files saved beside the app on the Mac:</strong> monthly lists of entries to approve, a records file (which can include the payee and memo text of bank-rule items that did not match, and a bank memo can carry a sender's name), a log, a file of month-end totals, a report file written by the company's separate receipt sweep, and a list of receipts or documents the owner asked to have fetched (<code>Fetch requests.json</code>, with supplier names, amounts and dates). These hold amounts, dates, supplier names and account names.</li>
 <li><strong>What it does not handle:</strong> health records and patient names. Autobooks does not connect to the clinic's practice-management system, and is designed never to store patient names. It handles bookkeeping data only. The company is responsible for personal information under BC's Personal Information Protection Act (PIPA) and follows its own privacy rules for patient information.</li>
 </ul>
 <h2>Where it is stored</h2>
@@ -26,7 +26,7 @@
 <li>No one else. We do not sell, rent or share data, and we show no advertising.</li>
 </ul>
 <h2>How long we keep it</h2>
-<p>Records are kept for the period the law requires for business records (generally six years in Canada). If Autobooks is disconnected, the owner removes the keys from the Keychain and disconnects the app in QuickBooks. Disconnecting does not delete Autobooks' working files: the owner then deletes the Autobooks folder from the Mac within 30 days, except records the law requires the company to keep.</p>
+<p>Records are kept for the period the law requires for business records (generally six years in Canada). If Autobooks is disconnected, the owner removes the keys from the Keychain and disconnects the app in QuickBooks. Disconnecting clears the keys and tells Intuit to cancel the connection. Autobooks' own button "Disconnect and delete my data too" also deletes its working files; if the owner uses only the plain disconnect, the owner then deletes the Autobooks folder from the Mac within 30 days, except records the law requires the company to keep.</p>
 <h2>Security and problems</h2>
 <p>Keys never go in chat, email or files. If a key leaks, the company resets it and tells Intuit within 24 hours, as Intuit's terms require. To ask a question or report a problem, write to info@advancetherapies.ca.</p>
 <h2>Changes</h2>
